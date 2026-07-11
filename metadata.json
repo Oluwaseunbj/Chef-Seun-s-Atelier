@@ -1,0 +1,6 @@
+{
+  "name": "Chef Seun's Atelier",
+  "description": "An expert culinary recipe generator custom-crafted by Chef Seun that turns ingredients into gourmet recipes using server-side Gemini AI and builds professional food imagery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
